@@ -7,5 +7,7 @@ public class Main {
         Estudiante e = new Estudiante("Ana Perez", "Software");
         System.out.println(e.saludar());
         e.mostrarInformacion();
+        Estudiante yo = new Estudiante("Marlon Guevara", "Tecnologias de la Informacion");
+        yo.mostrarInformacion();
     }
 }
