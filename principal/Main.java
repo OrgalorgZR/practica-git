@@ -4,7 +4,8 @@ import modelo.Estudiante;
 
 public class Main {
     public static void main(String[] args) {
-        Estudiante e = new Estudiante();
+        Estudiante e = new Estudiante("Ana Perez", "Software");
         System.out.println(e.saludar());
+        e.mostrarInformacion();
     }
 }
